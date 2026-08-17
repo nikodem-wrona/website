@@ -1,0 +1,61 @@
+---
+import { mailto, site } from '../config/site';
+---
+
+<section
+  id="contact"
+  class="contact anchor-target"
+  aria-labelledby="contact-title"
+>
+  <div class="shell contact-grid">
+    <p class="mono-label">07 / Contact</p>
+    <div class="contact-copy">
+      <h2 id="contact-title">Have a difficult engineering problem?</h2>
+      <p>
+        Send a short description of the project, its current state, and what is
+        at risk. You'll receive a direct response—not a sales sequence.
+      </p>
+    </div>
+
+    <div class="contact-actions">
+      <a class="contact-email" href={mailto}>{site.email}</a>
+      <div class="contact-buttons">
+        <button
+          class="button button--light"
+          type="button"
+          data-copy-email
+          data-email={site.email}
+        >
+          Copy email
+        </button>
+        <a class="button button--outline-light" href={mailto}>
+          Open email client
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="copy-status" data-copy-status role="status" aria-live="polite">
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+  const copyButton =
+    document.querySelector<HTMLButtonElement>('[data-copy-email]');
+  const copyStatus = document.querySelector<HTMLElement>('[data-copy-status]');
+
+  copyButton?.addEventListener('click', async () => {
+    const email = copyButton.dataset.email;
+    if (!email || !copyStatus) return;
+
+    try {
+      await navigator.clipboard.writeText(email);
+      copyStatus.textContent = 'Email copied to your clipboard.';
+      copyStatus.dataset.state = 'success';
+    } catch {
+      copyStatus.textContent =
+        'Copy failed. Select the email address above to copy it manually.';
+      copyStatus.dataset.state = 'error';
+    }
+  });
+</script>

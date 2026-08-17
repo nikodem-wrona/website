@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#121210"/>
+  <g fill="none" stroke="#5a5953" stroke-width="1">
+    <path d="M0 90h250v112h190v-58h266v168h190v-88h304"/>
+    <path d="M0 526h156V414h284v104h266V340h190v156h304"/>
+    <path d="M250 0v630M706 0v630" stroke-dasharray="4 12"/>
+    <circle cx="250" cy="202" r="7" fill="#121210"/>
+    <circle cx="440" cy="414" r="7" fill="#121210"/>
+    <circle cx="706" cy="312" r="7" fill="#121210"/>
+    <circle cx="896" cy="496" r="7" fill="#121210"/>
+  </g>
+  <rect x="72" y="68" width="72" height="40" fill="#faf8f1"/>
+  <text x="89" y="95" fill="#121210" font-family="monospace" font-size="18" font-weight="700">N/W</text>
+  <text x="72" y="186" fill="#faf8f1" font-family="Arial, sans-serif" font-size="64" font-weight="500" letter-spacing="-3">
+    <tspan x="72" dy="0">Engineering for problems</tspan>
+    <tspan x="72" dy="72">that don't fit a template.</tspan>
+  </text>
+  <text x="72" y="548" fill="#b8b5aa" font-family="monospace" font-size="18" letter-spacing="3">SPECIAL PROJECTS / EUROPE</text>
+</svg>

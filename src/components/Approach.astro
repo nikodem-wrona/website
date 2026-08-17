@@ -1,0 +1,62 @@
+---
+import { engagements, principles } from '../content/home';
+---
+
+<section
+  id="approach"
+  class="section anchor-target"
+  aria-labelledby="approach-title"
+>
+  <div class="shell">
+    <div class="section-heading section-heading--wide">
+      <p class="mono-label">05 / Engagement</p>
+      <h2 id="approach-title">A defined problem. An explicit outcome.</h2>
+      <p>
+        The shape of the work follows the situation. Every engagement starts
+        with what must change and ends with a system, decision, or capability
+        your team can own.
+      </p>
+    </div>
+
+    <ol class="engagement-list">
+      {
+        engagements.map((engagement, index) => (
+          <li>
+            <span class="engagement-list__number mono-label">
+              {String(index + 1).padStart(2, '0')}
+            </span>
+            <h3>{engagement.name}</h3>
+            <p>{engagement.description}</p>
+            <span class="engagement-list__arrow" aria-hidden="true">
+              ↘
+            </span>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+
+  <div class="principles shell" aria-labelledby="principles-title">
+    <div>
+      <p class="mono-label">Operating principles</p>
+      <h3 id="principles-title">Built for the handover.</h3>
+      <p>
+        Production is the baseline: architecture, testing, deployment,
+        observability, security, and maintainability belong inside the work—not
+        after it.
+      </p>
+    </div>
+    <ul>
+      {
+        principles.map((principle, index) => (
+          <li>
+            <span class="mono-label">
+              P{String(index + 1).padStart(2, '0')}
+            </span>
+            <span>{principle}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+---
+import { qualificationSignals } from '../content/home';
+---
+
+<section class="section section--ink" aria-labelledby="qualification-title">
+  <div class="shell section-grid">
+    <div class="section-intro">
+      <p class="mono-label">00 / Qualification</p>
+      <h2 id="qualification-title">When to call us</h2>
+      <p>
+        The work matters enough to need senior judgment, clear ownership, and an
+        honest route through uncertainty.
+      </p>
+    </div>
+    <ol class="signal-list">
+      {
+        qualificationSignals.map((signal, index) => (
+          <li>
+            <span class="signal-list__number mono-label">
+              {String(index + 1).padStart(2, '0')}
+            </span>
+            <span>{signal}</span>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
