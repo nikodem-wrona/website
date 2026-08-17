@@ -1,0 +1,12 @@
+.agents/
+.astro/
+.claude/
+.codex/
+.lighthouseci/
+dist/
+node_modules/
+openspec/
+playwright-report/
+test-results/
+tests/screenshots/
+pnpm-lock.yaml

@@ -1,0 +1,39 @@
+---
+import { capabilities } from '../content/home';
+---
+
+<section
+  id="expertise"
+  class="section shell anchor-target"
+  aria-labelledby="capabilities-title"
+>
+  <div class="section-heading">
+    <p class="mono-label">01–04 / Expertise</p>
+    <h2 id="capabilities-title">Capabilities that follow the problem.</h2>
+    <p>
+      We work across system boundaries when the outcome cannot be separated
+      neatly into a single discipline.
+    </p>
+  </div>
+
+  <div class="capability-grid">
+    {
+      capabilities.map((capability) => (
+        <article class="capability-card">
+          <div class="capability-card__top">
+            <span class="capability-card__number mono-label">
+              {capability.number}
+            </span>
+          </div>
+          <h3>{capability.title}</h3>
+          <p>{capability.description}</p>
+          <ul>
+            {capability.services.map((service) => (
+              <li>{service}</li>
+            ))}
+          </ul>
+        </article>
+      ))
+    }
+  </div>
+</section>

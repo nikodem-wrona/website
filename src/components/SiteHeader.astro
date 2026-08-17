@@ -1,0 +1,24 @@
+---
+import { mailto, site } from '../config/site';
+---
+
+<header class="site-header">
+  <div class="site-header__inner shell">
+    <a class="wordmark" href="#top" aria-label={`${site.name}, back to top`}>
+      <span class="wordmark__mark" aria-hidden="true">N/W</span>
+      <span>{site.name}</span>
+    </a>
+
+    <a class="header-action" href="#contact">
+      <span>Start a conversation</span>
+      <span aria-hidden="true">↘</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#expertise">Expertise</a>
+      <a href="#approach">Approach</a>
+      <a href="#about">About</a>
+      <a href={mailto}>Email</a>
+    </nav>
+  </div>
+</header>
