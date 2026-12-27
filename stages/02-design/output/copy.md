@@ -2,24 +2,22 @@
 
 **Title:** Nikodem Wrona, software engineer
 
-**Heading:** I'm Nikodem Wrona, a software engineer building AI tools for schools.
+**Search and share description:** builds AI tools for teachers and students
 
-**Intro:** This page is the short version. To get to know me better, write to me.
+**Heading:** I'm Nikodem Wrona. I build AI tools for teachers and students.
 
-**Email:** wronanikodem@gmail.com
-
-**Actions:** Copy email (becomes "Copied"), LinkedIn, GitHub
+**Intro:** I've worked in software since 2018 and in education since 2021, across the whole product: database, backend and interface.
 
 ## Work
 
-- **Schoolhub**, founding engineer, 2025 to now. An AI learning platform with nearly 80,000 users. I built the first version of its study workspaces, where AI answers from your own sources.
-- **Pickatale**, senior, then lead engineer, 2021 to 2026. Reading for children. I led four people and built most of an AI system that creates books.
-- **Brainhub**, full-stack developer, 2018 to 2021. Web and mobile products for international clients.
+Each company name links to its site or app.
 
-## Ask me about
+- **Schoolhub**, founding engineer, 2025 to now. A learning platform for schools. I built the first version of its study workspaces, where AI answers from the documents you add.
+- **Pickatale**, engineer and team lead, 2021 to 2026. Reading for children. I led four people and built almost all of an AI system that writes, illustrates and narrates books.
+- **Brainhub**, full-stack developer, 2018 to 2021. Web and mobile apps for clients, including an iPad app for a fashion publication.
 
-Each topic opens an email with the topic as its subject.
+## Get in touch
 
-- Getting AI to cite its sources
-- Making a children's book with a team of AI agents
-- Moving a live platform to another cloud
+Want to know more? Write to me, whether you're building something for schools or curious how AI makes a children's book.
+
+wronanikodem@gmail.com, LinkedIn, GitHub

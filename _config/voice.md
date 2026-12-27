@@ -2,7 +2,8 @@
 
 - First person, plain verbs, short sentences.
 - Say what was built and who it is for. No adjectives that praise the work.
-- One line per job. If a detail makes a good conversation, offer it as a topic instead of explaining it.
-- Numbers only when they are sourced and help a stranger judge scale. One is enough.
-- Every page ends up at the same action: write to Nikodem.
+- One or two sentences per job. Name the concrete thing: "writes, illustrates and narrates books", not "creates books".
+- Numbers only when they are already public.
+- Never write about the page itself.
+- Show the work first, then invite the reader to write, with a reason to.
 - Sentence case everywhere.

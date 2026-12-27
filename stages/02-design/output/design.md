@@ -1,35 +1,34 @@
 # Design spec
 
-**Idea:** the page is an invitation to talk, so the email address is the picture. It runs the full width of the page at any screen size. Everything else stays at reading size.
+**Idea:** a well-set introduction. The heading says who Nikodem is, the work backs it up, and contact sits beside it at reading size.
 
 ## Layout
 
 ```
-I'm Nikodem Wrona, a software
-engineer building AI tools for schools.
+I'm Nikodem Wrona. I build AI tools
+for teachers and students.
 
-This page is the short version. ...
+I've worked in software since 2018 ...
 
-wronanikodem@gmail.com      <- full width
-Copy email  LinkedIn  GitHub
-
-Work                    Ask me about
-Schoolhub  2025 to now  Getting AI to cite its sources
-...                     ...
+Work                    Get in touch
+Schoolhub               Want to know more? ...
+Founding engineer ...   wronanikodem@gmail.com
+...                     LinkedIn
+                        GitHub
 ```
 
-One column below 760px. Maximum width 1120px.
+One column below 760px, with contact last. Maximum width 1120px.
 
 ## Type
 
-Schibsted Grotesk, one variable file served from the site. It was drawn for a Scandinavian news publisher, which suits work made for Nordic schools, and it stays clear at both 17px and 90px.
+Schibsted Grotesk, one variable file served from the site.
 
 | Use | Size | Weight |
 |-----|------|--------|
-| Email | Scales with page width | 600 |
 | Heading | 28 to 44px | 500 |
-| Text | 17px | 400 |
-| Section and company names | 17px | 650 |
+| Section names | 22px | 650 |
+| Company names | 17px | 650 |
+| Text and contact details | 17px | 400 |
 
 ## Color
 
@@ -42,4 +41,4 @@ Schibsted Grotesk, one variable file served from the site. It was drawn for a Sc
 ## Behavior
 
 - Links are underlined, and the line thickens on hover.
-- "Copy email" appears only when scripts run. The address is a normal email link without them.
+- No scripts.

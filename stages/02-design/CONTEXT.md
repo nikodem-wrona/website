@@ -14,15 +14,15 @@ Turn the facts into final copy and a page design.
 ## Process
 
 1. Write the final copy.
-2. Decide the layout, type and color. Pick one memorable element and keep the rest quiet.
-3. Remove one thing.
+2. Decide the layout, type and color. The work comes first and contact follows it.
+3. Critique the result, record the findings in `output/critique.md`, and fix them.
 4. Run the audit, then write the output.
 
 ## Audit
 
 - The page has under 150 words of copy.
 - Every claim appears in `content.md`.
-- Email is the most prominent thing on the page.
+- Contact details are easy to find and set at reading size.
 - Text contrast is at least 4.5:1 in both color schemes.
 
 ## Outputs
@@ -31,6 +31,7 @@ Turn the facts into final copy and a page design.
 |----------|----------|--------|
 | Final copy | `output/copy.md` | Markdown |
 | Design spec | `output/design.md` | Markdown |
+| Critique | `output/critique.md` | Markdown |
 
 ## Checkpoint
 

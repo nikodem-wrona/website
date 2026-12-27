@@ -20,7 +20,7 @@ Make the page and prove it works.
 ## Audit
 
 - No sideways scrolling at 360px.
-- Every link and the copy button work with a keyboard.
+- Every link works with a keyboard.
 - No requests to other hosts.
 - No file in the repository breaks `privacy.md`. Search for the private values from the source document without saving them here.
 
